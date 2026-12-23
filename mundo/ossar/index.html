@@ -56,7 +56,7 @@
 	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Seleccionar tema</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Oscuro</option><option value="light" data-astro-cid-2z5xp7gb>Claro</option><option value="auto" selected data-astro-cid-2z5xp7gb>Automático</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
 		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
 		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
-	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>En esta página<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Sinopsis</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#cómo-llegar" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Cómo llegar</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#qué-hay-adentro" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Qué hay adentro</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#parcelas-en-alquiler" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Parcelas en alquiler</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#el-banco-y-la-casa-de-subastas" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>El banco y la casa de subastas</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#quiénes-viven-aquí" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Quiénes viven aquí</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/sv26-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">En esta página</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Sinopsis</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#cómo-llegar" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Cómo llegar</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#qué-hay-adentro" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Qué hay adentro</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#parcelas-en-alquiler" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Parcelas en alquiler</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#el-banco-y-la-casa-de-subastas" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>El banco y la casa de subastas</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#quiénes-viven-aquí" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Quiénes viven aquí</span></a></li></ul></nav></starlight-toc><script type="module" src="/sv26-wiki/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="es" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Ossar</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>La última ciudad libre de su reino: una ciudad amurallada, con castillo propio, en la península de enfrente de la Costa de Juncal. Adentro no aparecen enemigos y no hay combate entre jugadores.</p>
+	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>En esta página<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Sinopsis</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#cómo-llegar" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Cómo llegar</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#qué-hay-adentro" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Qué hay adentro</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#el-castillo" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>El castillo</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#el-templo-y-su-portal" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>El templo y su portal</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#parcelas-en-alquiler" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Parcelas en alquiler</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#el-banco-y-la-casa-de-subastas" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>El banco y la casa de subastas</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#quiénes-viven-aquí" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Quiénes viven aquí</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#tiendas" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Tiendas</span></a><ul class="isMobile" style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#flores-y-hierbas" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Flores y Hierbas</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#huerta-del-puente" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Huerta del Puente</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#horno-de-la-plaza" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Horno de la Plaza</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#carpintería" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Carpintería</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#proveeduría-del-puerto" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Proveeduría del Puerto</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#pesca-de-ossar" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Pesca de Ossar</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#taberna-del-puente" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Taberna del Puente</span></a></li></ul></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/sv26-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">En esta página</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Sinopsis</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#cómo-llegar" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Cómo llegar</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#qué-hay-adentro" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Qué hay adentro</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#el-castillo" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>El castillo</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#el-templo-y-su-portal" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>El templo y su portal</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#parcelas-en-alquiler" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Parcelas en alquiler</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#el-banco-y-la-casa-de-subastas" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>El banco y la casa de subastas</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#quiénes-viven-aquí" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Quiénes viven aquí</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#tiendas" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Tiendas</span></a><ul style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#flores-y-hierbas" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Flores y Hierbas</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#huerta-del-puente" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Huerta del Puente</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#horno-de-la-plaza" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Horno de la Plaza</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#carpintería" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Carpintería</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#proveeduría-del-puerto" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Proveeduría del Puerto</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#pesca-de-ossar" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Pesca de Ossar</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#taberna-del-puente" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Taberna del Puente</span></a></li></ul></li></ul></nav></starlight-toc><script type="module" src="/sv26-wiki/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="es" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Ossar</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>La última ciudad libre de su reino: una ciudad amurallada, con castillo propio, en la península de enfrente de la Costa de Juncal. Adentro no aparecen enemigos y no hay combate entre jugadores.</p>
 <p><img src="/sv26-wiki/img/extra/ossar_entera.jpg" alt="Ossar desde el aire"></p>
 <div class="sl-heading-wrapper level-h2"><h2 id="cómo-llegar">Cómo llegar</h2><a class="sl-anchor-link" href="#cómo-llegar"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Cómo llegar»</span></a></div>
 <ul>
@@ -93,12 +93,25 @@
 <td>Teatro</td>
 <td>X 2106 Z 5557</td>
 </tr>
+<tr>
+<td>Taberna</td>
+<td>X 2165 Z 5552</td>
+</tr>
+<tr>
+<td>Gremio</td>
+<td>X 2227 Z 5501</td>
+</tr>
 </tbody>
 </table>
 <p>Cuatro avenidas de piso claro, con faroles a los lados, salen de la plaza mayor: hacia la Puerta del Puente, el puerto, el castillo y el barrio alto.</p>
 <div class="galeria"><figure><img src="/sv26-wiki/img/extra/ossar_mercado.jpg" alt="El mercado" loading="lazy"><figcaption>El mercado</figcaption></figure><figure><img src="/sv26-wiki/img/extra/ossar_canal.jpg" alt="Los canales" loading="lazy"><figcaption>Los canales</figcaption></figure><figure><img src="/sv26-wiki/img/extra/ossar_templo.jpg" alt="El templo" loading="lazy"><figcaption>El templo</figcaption></figure><figure><img src="/sv26-wiki/img/extra/ossar_banco.jpg" alt="La plaza mayor y el banco" loading="lazy"><figcaption>La plaza mayor y el banco</figcaption></figure><figure><img src="/sv26-wiki/img/extra/ossar_teatrin.jpg" alt="El teatro" loading="lazy"><figcaption>El teatro</figcaption></figure><figure><img src="/sv26-wiki/img/extra/ossar_av2.jpg" alt="La avenida del puente" loading="lazy"><figcaption>La avenida del puente</figcaption></figure><figure><img src="/sv26-wiki/img/extra/ossar_mar.jpg" alt="El castillo desde el mar" loading="lazy"><figcaption>El castillo desde el mar</figcaption></figure></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="el-castillo">El castillo</h2><a class="sl-anchor-link" href="#el-castillo"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «El castillo»</span></a></div>
+<p>La puerta está abierta. Adentro hay un salón del trono, un comedor, una biblioteca bajo la cúpula y, subiendo la escalera del salón, la sala del consejo. La guardia vigila cada sala.</p>
+<div class="galeria"><figure><img src="/sv26-wiki/img/extra/ossar_trono.jpg" alt="El salón del trono" loading="lazy"><figcaption>El salón del trono</figcaption></figure><figure><img src="/sv26-wiki/img/extra/ossar_vestibulo.jpg" alt="La entrada" loading="lazy"><figcaption>La entrada</figcaption></figure><figure><img src="/sv26-wiki/img/extra/ossar_biblioteca.jpg" alt="La biblioteca" loading="lazy"><figcaption>La biblioteca</figcaption></figure><figure><img src="/sv26-wiki/img/extra/ossar_comedor.jpg" alt="El comedor" loading="lazy"><figcaption>El comedor</figcaption></figure></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="el-templo-y-su-portal">El templo y su portal</h2><a class="sl-anchor-link" href="#el-templo-y-su-portal"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «El templo y su portal»</span></a></div>
+<p>En el templo de los canales (<strong>X 2294 Z 5307</strong>) hay un aro de piedra que lleva a Tierras de nadie, el mundo libre. Está apagado hasta que completas la misión de Dulmy en la Aldea Dango. La vuelta siempre sale en la aldea. Llegar al templo suma un descubrimiento.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="parcelas-en-alquiler">Parcelas en alquiler</h2><a class="sl-anchor-link" href="#parcelas-en-alquiler"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Parcelas en alquiler»</span></a></div>
-<p>Hay 18 y se alquilan <a href="/sv26-wiki/mundo/aldea-y-parcelas/#alquilar-una-parcela">igual que en la Aldea Dango</a>, en su cartel: las de 10×10, por 3 platas a la semana; las de 20×20, por 8. Cada persona puede tener una por ciudad: una en la aldea y otra en Ossar.</p>
+<p>Hay 18 y se alquilan <a href="/sv26-wiki/mundo/aldea-y-parcelas/#alquilar-una-parcela">igual que en la Aldea Dango</a>, en su cartel, que siempre está del lado de la calle: las de 10×10, por 3 platas a la semana; las de 20×20, por 8. Cada persona puede tener una por ciudad: una en la aldea y otra en Ossar. Si ya tienes una y eliges otra en la misma ciudad, puedes cambiarte: dejas la anterior con todo lo construido y no se devuelve lo pagado.</p>
 <table>
 <thead>
 <tr>
@@ -111,92 +124,92 @@
 <tr>
 <td>1</td>
 <td>20×20</td>
-<td>X 1977 Z 5462</td>
+<td>X 1977 Z 5471</td>
 </tr>
 <tr>
 <td>2</td>
 <td>20×20</td>
-<td>X 2031 Z 5572</td>
+<td>X 2040 Z 5572</td>
 </tr>
 <tr>
 <td>3</td>
 <td>20×20</td>
-<td>X 2387 Z 5495</td>
+<td>X 2396 Z 5495</td>
 </tr>
 <tr>
 <td>4</td>
 <td>10×10</td>
-<td>X 2161 Z 5559</td>
+<td>X 2161 Z 5565</td>
 </tr>
 <tr>
 <td>5</td>
 <td>10×10</td>
-<td>X 2106 Z 5622</td>
+<td>X 2109 Z 5622</td>
 </tr>
 <tr>
 <td>6</td>
 <td>10×10</td>
-<td>X 2038 Z 5357</td>
+<td>X 2038 Z 5361</td>
 </tr>
 <tr>
 <td>7</td>
 <td>10×10</td>
-<td>X 1988 Z 5520</td>
+<td>X 1996 Z 5520</td>
 </tr>
 <tr>
 <td>8</td>
 <td>10×10</td>
-<td>X 2033 Z 5527</td>
+<td>X 2036 Z 5527</td>
 </tr>
 <tr>
 <td>9</td>
 <td>10×10</td>
-<td>X 2239 Z 5528</td>
+<td>X 2246 Z 5528</td>
 </tr>
 <tr>
 <td>10</td>
 <td>10×10</td>
-<td>X 2089 Z 5442</td>
+<td>X 2089 Z 5448</td>
 </tr>
 <tr>
 <td>11</td>
 <td>10×10</td>
-<td>X 2371 Z 5413</td>
+<td>X 2375 Z 5413</td>
 </tr>
 <tr>
 <td>12</td>
 <td>10×10</td>
-<td>X 2078 Z 5581</td>
+<td>X 2078 Z 5587</td>
 </tr>
 <tr>
 <td>13</td>
 <td>10×10</td>
-<td>X 2364 Z 5519</td>
+<td>X 2364 Z 5522</td>
 </tr>
 <tr>
 <td>14</td>
 <td>10×10</td>
-<td>X 1965 Z 5557</td>
+<td>X 1973 Z 5557</td>
 </tr>
 <tr>
 <td>15</td>
 <td>10×10</td>
-<td>X 2381 Z 5582</td>
+<td>X 2381 Z 5586</td>
 </tr>
 <tr>
 <td>16</td>
 <td>10×10</td>
-<td>X 2067 Z 5473</td>
+<td>X 2068 Z 5473</td>
 </tr>
 <tr>
 <td>17</td>
 <td>10×10</td>
-<td>X 2234 Z 5473</td>
+<td>X 2242 Z 5473</td>
 </tr>
 <tr>
 <td>18</td>
 <td>10×10</td>
-<td>X 2077 Z 5384</td>
+<td>X 2077 Z 5385</td>
 </tr>
 </tbody>
 </table>
@@ -253,7 +266,425 @@
 <td>Jardinero</td>
 <td>El barrio alto</td>
 </tr>
+<tr>
+<td>Anselmo</td>
+<td>Tabernero</td>
+<td>La taberna</td>
+</tr>
+<tr>
+<td>Isaura</td>
+<td>Maestre del gremio: abre el tablero de misiones</td>
+<td>El gremio</td>
+</tr>
+<tr>
+<td>Baltasar y Ofelia</td>
+<td>Mayordomo y bibliotecaria</td>
+<td>El castillo</td>
+</tr>
 </tbody>
 </table>
-<p>Todavía no hay tiendas ni misiones.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="tiendas">Tiendas</h2><a class="sl-anchor-link" href="#tiendas"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Tiendas»</span></a></div>
+<p>En cada una también puedes vender lo que lleves encima.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="flores-y-hierbas">Flores y Hierbas</h3><a class="sl-anchor-link" href="#flores-y-hierbas"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Flores y Hierbas»</span></a></div>
+<p>Bruna, en: mercado.</p>
+<table>
+<thead>
+<tr>
+<th>Objeto</th>
+<th>Cantidad</th>
+<th>Precio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Poción de vida mediana (nivel 20)</td>
+<td>1</td>
+<td>9 platas y 50 bronces</td>
+</tr>
+<tr>
+<td>Poción de vida grande (nivel 40)</td>
+<td>1</td>
+<td>21 platas</td>
+</tr>
+<tr>
+<td>Poción de maná mediana (nivel 20)</td>
+<td>1</td>
+<td>8 platas y 50 bronces</td>
+</tr>
+<tr>
+<td>Poción de maná grande (nivel 40)</td>
+<td>1</td>
+<td>19 platas</td>
+</tr>
+<tr>
+<td>Lirios del templo</td>
+<td>8</td>
+<td>1 plata y 80 bronces</td>
+</tr>
+<tr>
+<td>Tulipanes blancos</td>
+<td>8</td>
+<td>1 plata y 60 bronces</td>
+</tr>
+<tr>
+<td>Azalea de Ossar</td>
+<td>2</td>
+<td>3 platas y 20 bronces</td>
+</tr>
+<tr>
+<td>Pétalos rosados</td>
+<td>16</td>
+<td>2 platas y 40 bronces</td>
+</tr>
+<tr>
+<td>Macetas</td>
+<td>4</td>
+<td>1 plata y 40 bronces</td>
+</tr>
+<tr>
+<td>Musgo de los canales</td>
+<td>8</td>
+<td>2 platas y 60 bronces</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h3"><h3 id="huerta-del-puente">Huerta del Puente</h3><a class="sl-anchor-link" href="#huerta-del-puente"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Huerta del Puente»</span></a></div>
+<p>Mateo, en: mercado.</p>
+<table>
+<thead>
+<tr>
+<th>Objeto</th>
+<th>Cantidad</th>
+<th>Precio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Repollo fresco</td>
+<td>1</td>
+<td>80 bronces</td>
+</tr>
+<tr>
+<td>Chile picante</td>
+<td>1</td>
+<td>1 plata y 30 bronces</td>
+</tr>
+<tr>
+<td>Remolachas</td>
+<td>8</td>
+<td>1 plata y 70 bronces</td>
+</tr>
+<tr>
+<td>Papas</td>
+<td>8</td>
+<td>1 plata y 70 bronces</td>
+</tr>
+<tr>
+<td>Zanahorias</td>
+<td>8</td>
+<td>1 plata y 80 bronces</td>
+</tr>
+<tr>
+<td>Bayas luminosas</td>
+<td>8</td>
+<td>2 platas y 60 bronces</td>
+</tr>
+<tr>
+<td>Zanahorias doradas</td>
+<td>4</td>
+<td>6 platas y 20 bronces</td>
+</tr>
+<tr>
+<td>Fardos de heno</td>
+<td>4</td>
+<td>4 platas y 20 bronces</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h3"><h3 id="horno-de-la-plaza">Horno de la Plaza</h3><a class="sl-anchor-link" href="#horno-de-la-plaza"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Horno de la Plaza»</span></a></div>
+<p>Orlando, en: mercado.</p>
+<table>
+<thead>
+<tr>
+<th>Objeto</th>
+<th>Cantidad</th>
+<th>Precio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bife con verduras</td>
+<td>1</td>
+<td>2 platas y 40 bronces</td>
+</tr>
+<tr>
+<td>Jamón curado</td>
+<td>1</td>
+<td>2 platas y 10 bronces</td>
+</tr>
+<tr>
+<td>Porción de pizza</td>
+<td>1</td>
+<td>1 plata y 90 bronces</td>
+</tr>
+<tr>
+<td>Sándwich del explorador</td>
+<td>1</td>
+<td>2 platas</td>
+</tr>
+<tr>
+<td>Salchichas asadas</td>
+<td>1</td>
+<td>1 plata y 70 bronces</td>
+</tr>
+<tr>
+<td>Tiras de panceta</td>
+<td>1</td>
+<td>1 plata y 80 bronces</td>
+</tr>
+<tr>
+<td>Jarra de sidra</td>
+<td>1</td>
+<td>2 platas y 20 bronces</td>
+</tr>
+<tr>
+<td>Torta de la fundación</td>
+<td>1</td>
+<td>4 platas y 80 bronces</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h3"><h3 id="carpintería">Carpintería</h3><a class="sl-anchor-link" href="#carpintería"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Carpintería»</span></a></div>
+<p>Efraín, en: mercado.</p>
+<table>
+<thead>
+<tr>
+<th>Objeto</th>
+<th>Cantidad</th>
+<th>Precio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tablas de cerezo</td>
+<td>16</td>
+<td>3 platas y 80 bronces</td>
+</tr>
+<tr>
+<td>Tablas de roble oscuro</td>
+<td>16</td>
+<td>3 platas</td>
+</tr>
+<tr>
+<td>Postigos</td>
+<td>8</td>
+<td>2 platas y 60 bronces</td>
+</tr>
+<tr>
+<td>Barriles</td>
+<td>2</td>
+<td>2 platas y 80 bronces</td>
+</tr>
+<tr>
+<td>Estantes con libros</td>
+<td>2</td>
+<td>5 platas y 20 bronces</td>
+</tr>
+<tr>
+<td>Atril</td>
+<td>1</td>
+<td>4 platas y 20 bronces</td>
+</tr>
+<tr>
+<td>Biblioteca tallada</td>
+<td>1</td>
+<td>3 platas y 40 bronces</td>
+</tr>
+<tr>
+<td>Marcos</td>
+<td>4</td>
+<td>2 platas y 60 bronces</td>
+</tr>
+<tr>
+<td>Cuadros</td>
+<td>2</td>
+<td>2 platas y 40 bronces</td>
+</tr>
+<tr>
+<td>Andamios</td>
+<td>16</td>
+<td>2 platas y 40 bronces</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h3"><h3 id="proveeduría-del-puerto">Proveeduría del Puerto</h3><a class="sl-anchor-link" href="#proveeduría-del-puerto"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Proveeduría del Puerto»</span></a></div>
+<p>Tobías, en: puerto.</p>
+<table>
+<thead>
+<tr>
+<th>Objeto</th>
+<th>Cantidad</th>
+<th>Precio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bote con cofre</td>
+<td>1</td>
+<td>6 platas y 50 bronces</td>
+</tr>
+<tr>
+<td>Catalejo (nivel 12)</td>
+<td>1</td>
+<td>22 platas</td>
+</tr>
+<tr>
+<td>Faroles de llama azul</td>
+<td>2</td>
+<td>4 platas y 60 bronces</td>
+</tr>
+<tr>
+<td>Luces del coloso</td>
+<td>2</td>
+<td>9 platas</td>
+</tr>
+<tr>
+<td>Cadenas</td>
+<td>8</td>
+<td>4 platas y 20 bronces</td>
+</tr>
+<tr>
+<td>Sogas</td>
+<td>2</td>
+<td>3 platas</td>
+</tr>
+<tr>
+<td>Caracola</td>
+<td>1</td>
+<td>18 platas</td>
+</tr>
+<tr>
+<td>Piedra del rompeolas</td>
+<td>8</td>
+<td>6 platas y 40 bronces</td>
+</tr>
+<tr>
+<td>Flechas</td>
+<td>32</td>
+<td>2 platas y 60 bronces</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h3"><h3 id="pesca-de-ossar">Pesca de Ossar</h3><a class="sl-anchor-link" href="#pesca-de-ossar"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Pesca de Ossar»</span></a></div>
+<p>Ramiro, en: puerto.</p>
+<table>
+<thead>
+<tr>
+<th>Objeto</th>
+<th>Cantidad</th>
+<th>Precio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Camarones al vapor</td>
+<td>1</td>
+<td>1 plata y 70 bronces</td>
+</tr>
+<tr>
+<td>Filete de salmón</td>
+<td>1</td>
+<td>1 plata y 90 bronces</td>
+</tr>
+<tr>
+<td>Caña de pescar</td>
+<td>1</td>
+<td>4 platas y 50 bronces</td>
+</tr>
+<tr>
+<td>Salmones</td>
+<td>6</td>
+<td>2 platas y 20 bronces</td>
+</tr>
+<tr>
+<td>Pez de colores</td>
+<td>2</td>
+<td>2 platas y 60 bronces</td>
+</tr>
+<tr>
+<td>Pez globo</td>
+<td>2</td>
+<td>3 platas y 40 bronces</td>
+</tr>
+<tr>
+<td>Tinta luminosa</td>
+<td>4</td>
+<td>4 platas y 20 bronces</td>
+</tr>
+<tr>
+<td>Esponja</td>
+<td>1</td>
+<td>16 platas</td>
+</tr>
+<tr>
+<td>Algas</td>
+<td>16</td>
+<td>1 plata y 40 bronces</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h3"><h3 id="taberna-del-puente">Taberna del Puente</h3><a class="sl-anchor-link" href="#taberna-del-puente"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Taberna del Puente»</span></a></div>
+<p>Anselmo, en: taberna.</p>
+<table>
+<thead>
+<tr>
+<th>Objeto</th>
+<th>Cantidad</th>
+<th>Precio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jarra de sidra</td>
+<td>1</td>
+<td>2 platas y 20 bronces</td>
+</tr>
+<tr>
+<td>Licor carmesí</td>
+<td>1</td>
+<td>2 platas y 60 bronces</td>
+</tr>
+<tr>
+<td>Pata de pavo asada</td>
+<td>1</td>
+<td>2 platas y 60 bronces</td>
+</tr>
+<tr>
+<td>Carne ahumada</td>
+<td>1</td>
+<td>2 platas y 40 bronces</td>
+</tr>
+<tr>
+<td>Pollo asado entero</td>
+<td>1</td>
+<td>2 platas y 30 bronces</td>
+</tr>
+<tr>
+<td>Caldo de huesos</td>
+<td>1</td>
+<td>2 platas y 10 bronces</td>
+</tr>
+<tr>
+<td>Sopa de la posada</td>
+<td>1</td>
+<td>1 plata y 80 bronces</td>
+</tr>
+<tr>
+<td>Galletas</td>
+<td>8</td>
+<td>1 plata y 60 bronces</td>
+</tr>
+</tbody>
+</table>
+<p>Todavía no hay misiones propias de la ciudad.</p>
 </div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3><a href="/sv26-wiki/mundo/puerto-juncal/" rel="prev" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span data-astro-cid-b5raizh3>Página anterior<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Puerto Juncal</span></span></a><a href="/sv26-wiki/taller/ingenieria/" rel="next" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span data-astro-cid-b5raizh3>Siguiente página<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Ingeniería</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>
