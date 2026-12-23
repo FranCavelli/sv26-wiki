@@ -56,16 +56,128 @@
 	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Seleccionar tema</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Oscuro</option><option value="light" data-astro-cid-2z5xp7gb>Claro</option><option value="auto" selected data-astro-cid-2z5xp7gb>Automático</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
 		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
 		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
-	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>En esta página<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Sinopsis</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#puestos-en-alquiler" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Puestos en alquiler</span></a><ul class="isMobile" style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#vender" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Vender</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#comprar" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Comprar</span></a></li></ul></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/sv26-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">En esta página</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Sinopsis</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#puestos-en-alquiler" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Puestos en alquiler</span></a><ul style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#vender" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Vender</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#comprar" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Comprar</span></a></li></ul></li></ul></nav></starlight-toc><script type="module" src="/sv26-wiki/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="es" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Axelia</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>La ciudad de los mercaderes: amurallada, con el mercado en la plaza y una feria afuera, frente a la puerta sur. Adentro y en la feria no aparecen enemigos y no hay combate entre jugadores.</p>
-<p><img src="/sv26-wiki/img/extra/axelia_feria.jpg" alt="La feria y la ciudad desde el aire"></p>
+	})();</script></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>En esta página<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Sinopsis</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#qué-hay-adentro" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Qué hay adentro</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#el-camino-a-ossar" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>El camino a Ossar</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#parcelas-en-alquiler" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Parcelas en alquiler</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#puestos-en-alquiler" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Puestos en alquiler</span></a><ul class="isMobile" style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#vender" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Vender</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#comprar" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Comprar</span></a></li></ul></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/sv26-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">En esta página</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Sinopsis</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#qué-hay-adentro" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Qué hay adentro</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#el-camino-a-ossar" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>El camino a Ossar</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#parcelas-en-alquiler" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Parcelas en alquiler</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#puestos-en-alquiler" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Puestos en alquiler</span></a><ul style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#vender" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Vender</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#comprar" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Comprar</span></a></li></ul></li></ul></nav></starlight-toc><script type="module" src="/sv26-wiki/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="es" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Axelia</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>La ciudad de los mercaderes: una muralla redonda, una plaza con fuente en el medio y 64 puestos alrededor. Adentro no aparecen enemigos y no hay combate entre jugadores.</p>
+<p><img src="/sv26-wiki/img/extra/axelia_aire2.jpg" alt="La ciudad desde el aire"></p>
+<div class="galeria"><figure><img src="/sv26-wiki/img/extra/axelia_plaza2.jpg" alt="La plaza y sus puestos" loading="lazy"><figcaption>La plaza y sus puestos</figcaption></figure><figure><img src="/sv26-wiki/img/extra/axelia_fuente2.jpg" alt="La fuente" loading="lazy"><figcaption>La fuente</figcaption></figure><figure><img src="/sv26-wiki/img/extra/axelia_posada2.jpg" alt="La Posada El Cruce" loading="lazy"><figcaption>La Posada El Cruce</figcaption></figure></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="qué-hay-adentro">Qué hay adentro</h2><a class="sl-anchor-link" href="#qué-hay-adentro"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Qué hay adentro»</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Lugar</th>
+<th>Dónde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fuente</td>
+<td>X 3600 Z 4556</td>
+</tr>
+<tr>
+<td>Puerta sur (Bram)</td>
+<td>X 3560 Z 4655</td>
+</tr>
+<tr>
+<td>Puerta norte (Odo)</td>
+<td>X 3615 Z 4426</td>
+</tr>
+<tr>
+<td>Casa de los Mercaderes (Garrel)</td>
+<td>X 3578 Z 4477</td>
+</tr>
+<tr>
+<td>Casa de Subastas (Leandro)</td>
+<td>X 3632 Z 4480</td>
+</tr>
+<tr>
+<td>Gremio de Aventureros (Ines)</td>
+<td>X 3682 Z 4532</td>
+</tr>
+<tr>
+<td>Banco (Elvira)</td>
+<td>X 3682 Z 4574</td>
+</tr>
+<tr>
+<td>Posada El Cruce (Marga)</td>
+<td>X 3606 Z 4637</td>
+</tr>
+<tr>
+<td>Guardia (Dorn)</td>
+<td>X 3551 Z 4631</td>
+</tr>
+<tr>
+<td>Carreta (Telmo), afuera de la puerta sur</td>
+<td>X 3571 Z 4676</td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li><strong>La plaza:</strong> X 3592 Z 4494.</li>
-<li><strong>La puerta sur y la feria:</strong> X 3579 Z 4570. Ahí termina el camino que viene de la Aldea Dango.</li>
+<li>Hugo, Nilda, Rufo, Adela, Bertín y Lucio atienden sus tiendas en los puestos de la plaza.</li>
 <li>Tiene <a href="/sv26-wiki/economia/reputacion/">reputación propia</a>.</li>
 </ul>
-<div class="galeria"><figure><img src="/sv26-wiki/img/extra/axelia_puestos.jpg" alt="Una de las calles de la feria" loading="lazy"><figcaption>Una de las calles de la feria</figcaption></figure><figure><img src="/sv26-wiki/img/extra/axelia_plaza.jpg" alt="La plaza del mercado" loading="lazy"><figcaption>La plaza del mercado</figcaption></figure></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="el-camino-a-ossar">El camino a Ossar</h2><a class="sl-anchor-link" href="#el-camino-a-ossar"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «El camino a Ossar»</span></a></div>
+<p>Sale de la puerta sur, bordea la montaña, pasa por la entrada de la <a href="/sv26-wiki/mazmorras/mina-del-ultimo-filon/">Mina del Último Filón</a> y llega hasta el puente de <a href="/sv26-wiki/mundo/ossar/">Ossar</a>.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="parcelas-en-alquiler">Parcelas en alquiler</h2><a class="sl-anchor-link" href="#parcelas-en-alquiler"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Parcelas en alquiler»</span></a></div>
+<p>Hay 12 parcelas de 10x10 dentro de la muralla. Se puede tener una por ciudad.</p>
+<table>
+<thead>
+<tr>
+<th>Parcela</th>
+<th>Dónde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>X 3506 Z 4568</td>
+</tr>
+<tr>
+<td>2</td>
+<td>X 3594 Z 4444</td>
+</tr>
+<tr>
+<td>3</td>
+<td>X 3502 Z 4520</td>
+</tr>
+<tr>
+<td>4</td>
+<td>X 3698 Z 4534</td>
+</tr>
+<tr>
+<td>5</td>
+<td>X 3694 Z 4566</td>
+</tr>
+<tr>
+<td>6</td>
+<td>X 3626 Z 4454</td>
+</tr>
+<tr>
+<td>7</td>
+<td>X 3684 Z 4592</td>
+</tr>
+<tr>
+<td>8</td>
+<td>X 3690 Z 4502</td>
+</tr>
+<tr>
+<td>9</td>
+<td>X 3648 Z 4632</td>
+</tr>
+<tr>
+<td>10</td>
+<td>X 3586 Z 4640</td>
+</tr>
+<tr>
+<td>11</td>
+<td>X 3526 Z 4590</td>
+</tr>
+<tr>
+<td>12</td>
+<td>X 3568 Z 4452</td>
+</tr>
+</tbody>
+</table>
 <div class="sl-heading-wrapper level-h2"><h2 id="puestos-en-alquiler">Puestos en alquiler</h2><a class="sl-anchor-link" href="#puestos-en-alquiler"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Puestos en alquiler»</span></a></div>
-<p>En la feria hay 16 puestos para vender lo tuyo a otros jugadores. Cuestan 5 platas por semana y cada persona puede tener uno, aparte de sus parcelas.</p>
+<p>En la plaza hay 40 puestos para vender lo tuyo a otros jugadores. Cuestan 5 platas por semana y cada persona puede tener uno, aparte de sus parcelas.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="vender">Vender</h3><a class="sl-anchor-link" href="#vender"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sección titulada «Vender»</span></a></div>
 <ol>
 <li>Toca un puesto libre y elige cuántas semanas, hasta cuatro.</li>
@@ -91,67 +203,163 @@
 <tbody>
 <tr>
 <td>1</td>
-<td>X 3551 Z 4566</td>
+<td>X 3610 Z 4537</td>
 </tr>
 <tr>
 <td>2</td>
-<td>X 3561 Z 4566</td>
+<td>X 3619 Z 4546</td>
 </tr>
 <tr>
 <td>3</td>
-<td>X 3595 Z 4566</td>
+<td>X 3610 Z 4575</td>
 </tr>
 <tr>
 <td>4</td>
-<td>X 3605 Z 4566</td>
+<td>X 3590 Z 4575</td>
 </tr>
 <tr>
 <td>5</td>
-<td>X 3531 Z 4572</td>
+<td>X 3581 Z 4546</td>
 </tr>
 <tr>
 <td>6</td>
-<td>X 3541 Z 4572</td>
+<td>X 3590 Z 4527</td>
 </tr>
 <tr>
 <td>7</td>
-<td>X 3551 Z 4572</td>
+<td>X 3610 Z 4527</td>
 </tr>
 <tr>
 <td>8</td>
-<td>X 3605 Z 4572</td>
+<td>X 3629 Z 4538</td>
 </tr>
 <tr>
 <td>9</td>
-<td>X 3615 Z 4572</td>
+<td>X 3629 Z 4546</td>
 </tr>
 <tr>
 <td>10</td>
-<td>X 3626 Z 4572</td>
+<td>X 3629 Z 4574</td>
 </tr>
 <tr>
 <td>11</td>
-<td>X 3531 Z 4585</td>
+<td>X 3610 Z 4585</td>
 </tr>
 <tr>
 <td>12</td>
-<td>X 3541 Z 4585</td>
+<td>X 3590 Z 4585</td>
 </tr>
 <tr>
 <td>13</td>
-<td>X 3551 Z 4585</td>
+<td>X 3571 Z 4574</td>
 </tr>
 <tr>
 <td>14</td>
-<td>X 3615 Z 4585</td>
+<td>X 3571 Z 4566</td>
 </tr>
 <tr>
 <td>15</td>
-<td>X 3551 Z 4591</td>
+<td>X 3571 Z 4538</td>
 </tr>
 <tr>
 <td>16</td>
-<td>X 3561 Z 4591</td>
+<td>X 3581 Z 4519</td>
+</tr>
+<tr>
+<td>17</td>
+<td>X 3590 Z 4519</td>
+</tr>
+<tr>
+<td>18</td>
+<td>X 3619 Z 4519</td>
+</tr>
+<tr>
+<td>19</td>
+<td>X 3628 Z 4519</td>
+</tr>
+<tr>
+<td>20</td>
+<td>X 3637 Z 4537</td>
+</tr>
+<tr>
+<td>21</td>
+<td>X 3637 Z 4566</td>
+</tr>
+<tr>
+<td>22</td>
+<td>X 3637 Z 4575</td>
+</tr>
+<tr>
+<td>23</td>
+<td>X 3628 Z 4593</td>
+</tr>
+<tr>
+<td>24</td>
+<td>X 3619 Z 4593</td>
+</tr>
+<tr>
+<td>25</td>
+<td>X 3590 Z 4593</td>
+</tr>
+<tr>
+<td>26</td>
+<td>X 3572 Z 4593</td>
+</tr>
+<tr>
+<td>27</td>
+<td>X 3563 Z 4584</td>
+</tr>
+<tr>
+<td>28</td>
+<td>X 3563 Z 4566</td>
+</tr>
+<tr>
+<td>29</td>
+<td>X 3563 Z 4546</td>
+</tr>
+<tr>
+<td>30</td>
+<td>X 3563 Z 4528</td>
+</tr>
+<tr>
+<td>31</td>
+<td>X 3590 Z 4509</td>
+</tr>
+<tr>
+<td>32</td>
+<td>X 3610 Z 4509</td>
+</tr>
+<tr>
+<td>33</td>
+<td>X 3647 Z 4537</td>
+</tr>
+<tr>
+<td>34</td>
+<td>X 3647 Z 4546</td>
+</tr>
+<tr>
+<td>35</td>
+<td>X 3647 Z 4575</td>
+</tr>
+<tr>
+<td>36</td>
+<td>X 3610 Z 4603</td>
+</tr>
+<tr>
+<td>37</td>
+<td>X 3590 Z 4603</td>
+</tr>
+<tr>
+<td>38</td>
+<td>X 3553 Z 4575</td>
+</tr>
+<tr>
+<td>39</td>
+<td>X 3553 Z 4566</td>
+</tr>
+<tr>
+<td>40</td>
+<td>X 3553 Z 4537</td>
 </tr>
 </tbody>
 </table>
